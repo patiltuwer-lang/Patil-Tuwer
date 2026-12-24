@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5b4bdb">
+<meta name="description" content="HAPPY LIFE STORE — उपयुक्त अॅप्स, शिक्षण, क्विझ आणि प्रेरणा एका ठिकाणी.">
+<title>HAPPY LIFE STORE</title>
+<style>
+:root{--p:#5b4bdb;--ink:#20213a;--muted:#666985;--bg:#f6f7ff;--card:#fff;--line:#e8e9f5}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(120deg,#5143c9,#8875f4);color:white;padding:18px 5%;position:sticky;top:0;z-index:5;box-shadow:0 3px 15px #25205a22}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.brand{font-weight:900;font-size:1.3rem;letter-spacing:.3px}.brand span{color:#ffe58c}
+nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:650;font-size:.94rem}
+main{max-width:1100px;margin:auto;padding:24px 18px}.hero{padding:46px 24px;border-radius:25px;background:linear-gradient(125deg,#e8e5ff,#fff);display:grid;grid-template-columns:1.4fr .8fr;gap:20px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:0 0 12px}.hero p{color:var(--muted);font-size:1.08rem}.hero-art{font-size:6rem;text-align:center}
+.btn{display:inline-block;background:var(--p);color:white;text-decoration:none;border:0;border-radius:12px;padding:11px 17px;font-weight:750;cursor:pointer}.btn.secondary{background:#eceaff;color:var(--p)}
+section{margin:30px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}h2{margin:0 0 6px;font-size:1.55rem}.muted{color:var(--muted)}
+.search{width:min(100%,360px);padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 5px 18px #28245a08}.emoji{font-size:2rem}.card h3{margin:8px 0 4px}.card p{color:var(--muted);margin:0 0 13px}.tag{display:inline-block;background:#f0efff;color:#5143c9;padding:4px 9px;border-radius:30px;font-size:.8rem;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px}
+form{display:grid;gap:11px}input,textarea,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:white}textarea{min-height:90px;resize:vertical}
+.notice{background:#fff7df;border:1px solid #f2dfa3;color:#6b5414;padding:12px 14px;border-radius:12px;font-size:.92rem}
+footer{text-align:center;padding:28px 15px;background:#22213b;color:#e9e8ff;margin-top:38px}
+#toast{display:none;margin-top:10px;padding:10px;background:#e9f8ef;color:#17653a;border-radius:10px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-art{font-size:4.5rem}.split{grid-template-columns:1fr}nav{gap:9px}nav a{font-size:.86rem}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">✨ HAPPY <span>LIFE</span> STORE</div><nav><a href="#apps">अॅप्स</a><a href="#learn">शिका</a><a href="#quiz">क्विझ</a><a href="#submit">अॅप पाठवा</a><a href="#about">आमच्याबद्दल</a></nav></div></header>
+<main>
+<div class="hero">
+ <div><span class="tag">एकाच ठिकाणी उपयोगी गोष्टी</span><h1>तुमच्या रोजच्या आयुष्यासाठी<br>HAPPY LIFE STORE</h1><p>उपयुक्त अॅप्स शोधा, नवीन गोष्टी शिका, क्विझ सोडवा आणि सकारात्मक राहा.</p><a class="btn" href="#apps">अॅप्स पाहा</a> <a class="btn secondary" href="#learn">शिकायला सुरुवात</a></div>
+ <div class="hero-art" aria-hidden="true">🌈📱🌱</div>
+</div>
+
+<section id="apps">
+ <div class="section-head"><div><h2>📲 उपयुक्त अॅप्स</h2><div class="muted">नावाने शोधा. सध्या नमुना अॅप्स दाखवले आहेत.</div></div><input class="search" id="appSearch" placeholder="अॅप शोधा..." aria-label="अॅप शोधा"></div>
+ <div class="grid" id="appGrid">
+  <article class="card app" data-name="शिक्षण अभ्यास"><div class="emoji">📚</div><h3>अभ्यास मित्र</h3><p>अभ्यासाचे नियोजन आणि शिकण्यासाठी उपयुक्त साधने.</p><span class="tag">शिक्षण</span></article>
+  <article class="card app" data-name="क्विझ सामान्य ज्ञान"><div class="emoji">🧠</div><h3>ज्ञान क्विझ</h3><p>सामान्य ज्ञानाचे प्रश्न सोडवून स्वतःची तयारी तपासा.</p><span class="tag">क्विझ</span></article>
+  <article class="card app" data-name="वेळ नियोजन"><div class="emoji">⏰</div><h3>वेळ नियोजक</h3><p>दिवसभरातील कामांची यादी तयार करा.</p><span class="tag">उपयोगी</span></article>
+  <article class="card app" data-name="प्रेरणा सकारात्मक विचार"><div class="emoji">🌟</div><h3>आजची प्रेरणा</h3><p>छोट्या सकारात्मक विचारांनी दिवसाची सुरुवात करा.</p><span class="tag">प्रेरणा</span></article>
+ </div><p class="muted" id="noResults" hidden>या नावाचे अॅप सापडले नाही.</p>
+</section>
+
+<section id="learn"><h2>📖 शिका आणि वाढा</h2><div class="grid">
+ <article class="card"><div class="emoji">💻</div><h3>डिजिटल कौशल्ये</h3><p>इंटरनेट, सुरक्षित पासवर्ड आणि ऑनलाइन जबाबदारी याबद्दल शिका.</p></article>
+ <article class="card"><div class="emoji">🗣️</div><h3>इंग्रजी सराव</h3><p>दररोज नवीन शब्द शिका आणि वाक्य तयार करण्याचा सराव करा.</p></article>
+ <article class="card"><div class="emoji">🎯</div><h3>ध्येय नियोजन</h3><p>मोठे ध्येय छोट्या, पूर्ण करता येणाऱ्या टप्प्यांत विभागा.</p></article>
+</div></section>
+
+<section id="quiz"><h2>🧩 छोटा ज्ञान-क्विझ</h2><div class="panel">
+ <p><strong>प्रश्न:</strong> संगणकाचा “मेंदू” म्हणून कोणत्या भागाला ओळखतात?</p>
+ <div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn secondary" onclick="answer(false)">मॉनिटर</button><button class="btn secondary" onclick="answer(true)">CPU</button><button class="btn secondary" onclick="answer(false)">कीबोर्ड</button></div><p id="quizResult" class="muted" aria-live="polite"></p>
+</div></section>
+
+<section id="submit"><h2>➕ तुमचे अॅप सुचवा</h2><div class="split">
+ <div class="panel"><p class="muted">तुमच्या अॅपची माहिती पाठवण्यासाठी खालील नमुना फॉर्म भरा.</p>
+ <form id="submitForm"><input id="appName" required placeholder="अॅपचे नाव"><input id="appLink" type="url" placeholder="अधिकृत अॅप/वेबसाइट लिंक (असल्यास)"><textarea id="appDesc" required placeholder="अॅप कशासाठी उपयोगी आहे?"></textarea><button class="btn" type="submit">माहिती तयार करा</button></form><div id="toast" role="status"></div></div>
+ <div class="panel"><h3>🔎 तपासणी आणि मंजुरी</h3><p class="muted">सुरक्षितता आणि उपयोगिता तपासल्यानंतरच अॅप स्टोअरमध्ये जोडले जाईल. अनोळखी APK थेट डाउनलोड करू नका.</p><div class="notice">टीप: हा सध्या फ्रंट-एंड डेमो आहे. फॉर्मची माहिती सर्व्हरवर साठवली किंवा मालकाकडे आपोआप पाठवली जात नाही. त्यासाठी सुरक्षित बॅकएंड जोडावा लागेल.</div></div>
+</div></section>
+
+<section id="about"><h2>💜 HAPPY LIFE बद्दल</h2><div class="panel"><p>HAPPY LIFE चे उद्दिष्ट — लोकांना उपयोगी माहिती, शिकण्याची संधी आणि सकारात्मक अनुभव देणे.</p><p class="muted">Made by Yash &amp; Yogita</p></div></section>
+</main>
+<footer>© 2026 HAPPY LIFE STORE · शिकत राहा, पुढे जात राहा 🌱</footer>
+<script>
+const search=document.getElementById('appSearch');
+search.addEventListener('input',()=>{let q=search.value.trim().toLocaleLowerCase('mr'),shown=0;document.querySelectorAll('.app').forEach(card=>{let ok=card.dataset.name.toLocaleLowerCase('mr').includes(q);card.hidden=!ok;if(ok)shown++});document.getElementById('noResults').hidden=shown!==0});
+function answer(correct){document.getElementById('quizResult').textContent=correct?'बरोबर! CPU सूचना आणि प्रक्रिया हाताळतो. 🎉':'पुन्हा प्रयत्न करा. योग्य उत्तर CPU आहे.'}
+document.getElementById('submitForm').addEventListener('submit',e=>{e.preventDefault();let data='HAPPY LIFE STORE — अॅप सुचवणी\\nनाव: '+document.getElementById('appName').value+'\\nलिंक: '+document.getElementById('appLink').value+'\\nमाहिती: '+document.getElementById('appDesc').value;let blob=new Blob([data],{type:'text/plain'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='happy-life-app-suggestion.txt';a.click();URL.revokeObjectURL(url);let t=document.getElementById('toast');t.style.display='block';t.textContent='माहितीची TXT फाईल तयार झाली. ती स्वतःकडे जतन झाली आहे; ती वेबसाइटवर आपोआप पाठवली जात नाही.';});
+</script>
+</body></html>
